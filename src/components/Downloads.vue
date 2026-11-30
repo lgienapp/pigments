@@ -25,6 +25,7 @@
 
 <script setup>
 import { ref, onMounted, computed } from 'vue';
+import formats from '../downloads.json';
 
 // Determine the base URL for file paths
 const baseUrl = ref('');
@@ -42,102 +43,5 @@ const fullPath = (path) => {
 };
 
 // File download formats with relative paths
-const downloadFormats = [
-  { 
-    id: 'apple', 
-    name: 'Apple Color List', 
-    filePath: '/downloads/pigments.clr',
-    fileName: 'pigments.clr'
-  },
-  { 
-    id: 'scss', 
-    name: 'SCSS Variables', 
-    filePath: '/downloads/_pigments.scss',
-    fileName: '_pigments.scss'
-  },
-  { 
-    id: 'bootstrap', 
-    name: 'Bootstrap SCSS', 
-    filePath: '/downloads/pigments.bootstrap.scss',
-    fileName: 'pigments.bootstrap.scss'
-  },
-  { 
-    id: 'css', 
-    name: 'CSS Variables', 
-    filePath: '/downloads/pigments.css',
-    fileName: 'pigments.css'
-  },
-  { 
-    id: 'gimp', 
-    name: 'GIMP Palette', 
-    filePath: '/downloads/pigments.gpl',
-    fileName: 'pigments.gpl'
-  },
-  { 
-    id: 'iterm', 
-    name: 'iTerm2 Colors', 
-    filePath: '/downloads/pigments.itermcolors',
-    fileName: 'pigments.itermcolors'
-  },
-  { 
-    id: 'json', 
-    name: 'JSON', 
-    filePath: '/downloads/pigments.json',
-    fileName: 'pigments.json'
-  },
-  { 
-    id: 'less', 
-    name: 'LESS Variables', 
-    filePath: '/downloads/pigments.less',
-    fileName: 'pigments.less'
-  },
-  { 
-    id: 'libreoffice', 
-    name: 'LibreOffice Palette', 
-    filePath: '/downloads/pigments.soc',
-    fileName: 'pigments.soc'
-  },
-  { 
-    id: 'material', 
-    name: 'Material Design', 
-    filePath: '/downloads/pigments.material.json',
-    fileName: 'pigments.material.json'
-  },
-  { 
-    id: 'react', 
-    name: 'React Theme', 
-    filePath: '/downloads/pigments.react.theme.js',
-    fileName: 'pigments.react.theme.js'
-  },
-  { 
-    id: 'sketch', 
-    name: 'Sketch Palette', 
-    filePath: '/downloads/pigments.sketchpalette',
-    fileName: 'pigments.sketchpalette'
-  },
-  { 
-    id: 'tex', 
-    name: 'TeX', 
-    filePath: '/downloads/pigments.sty',
-    fileName: 'pigments.sty'
-  },
-  { 
-    id: 'svg', 
-    name: 'SVG Swatches', 
-    filePath: '/downloads/pigments.svg',
-    fileName: 'pigments.svg'
-  },
-  { 
-    id: 'tailwind', 
-    name: 'Tailwind Config', 
-    filePath: '/downloads/pigments.tailwind.config.js',
-    fileName: 'pigments.tailwind.config.js'
-  },
-  { 
-    id: 'winterm', 
-    name: 'Windows Terminal Theme', 
-    filePath: '/downloads/pigments.winterm.json',
-    fileName: 'pigments.winterm.json'
-  }
-];
+const downloadFormats = formats;
 </script>

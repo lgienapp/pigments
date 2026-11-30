@@ -1,0 +1,23 @@
+{
+  "name": "Pigments Light",
+  "background": "#f1f0ef",
+  "foreground": "#2c2a27",
+  "black": "#4f4d4a",
+  "red": "#cb4245",
+  "green": "#677851",
+  "yellow": "#9f6520",
+  "blue": "#2e7c92",
+  "purple": "#7e62c0",
+  "cyan": "#4590a9",
+  "white": "#b3afab",
+  "brightBlack": "#898683",
+  "brightRed": "#f27666",
+  "brightGreen": "#89a377",
+  "brightYellow": "#c98f39",
+  "brightBlue": "#5ea4c0",
+  "brightPurple": "#a98ce4",
+  "brightCyan": "#79bacd",
+  "brightWhite": "#dddad7",
+  "selectionBackground": "#caedec",
+  "cursorColor": "#9f6520"
+}

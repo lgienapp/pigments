@@ -1,0 +1,410 @@
+{
+  "semanticHighlighting": true,
+  "colors": {
+    "focusBorder": "$accent",
+    "foreground": "$fg",
+    "descriptionForeground": "$fg-muted",
+    "errorForeground": "$error-text",
+    "icon.foreground": "$fg-soft",
+    "selection.background": "$selection/99",
+    "widget.border": "$surface",
+    "widget.shadow": "$shadow/40",
+    "editor.background": "$bg",
+    "editor.foreground": "$fg",
+    "editorLineNumber.foreground": "$fg-faint",
+    "editorLineNumber.activeForeground": "$fg-soft",
+    "editor.selectionBackground": "$selection/aa",
+    "editor.inactiveSelectionBackground": "$selection/55",
+    "editor.selectionHighlightBackground": "$selection/55",
+    "editor.wordHighlightBackground": "$selection/44",
+    "editor.findMatchBackground": "$find/aa",
+    "editor.findMatchHighlightBackground": "$find/55",
+    "editor.lineHighlightBackground": "$surface/80",
+    "editor.lineHighlightBorder": "$shadow/00",
+    "editorCursor.foreground": "$constant",
+    "editorWhitespace.foreground": "$whitespace",
+    "editorIndentGuide.background1": "$surface",
+    "editorIndentGuide.activeBackground1": "$guide",
+    "editorBracketMatch.background": "$selection/66",
+    "editorBracketMatch.border": "$accent",
+    "editorBracketHighlight.foreground1": "$constant",
+    "editorBracketHighlight.foreground2": "$keyword",
+    "editorBracketHighlight.foreground3": "$accent",
+    "editorError.foreground": "$error",
+    "editorWarning.foreground": "$warning",
+    "editorInfo.foreground": "$accent",
+    "editorHint.foreground": "$success",
+    "editorGutter.addedBackground": "$gutter-added",
+    "editorGutter.modifiedBackground": "$gutter-modified",
+    "editorGutter.deletedBackground": "$gutter-deleted",
+    "diffEditor.insertedTextBackground": "$diff-inserted/66",
+    "diffEditor.removedTextBackground": "$diff-removed/66",
+    "editorWidget.background": "$surface",
+    "editorWidget.border": "$surface",
+    "editorHoverWidget.background": "$surface",
+    "editorHoverWidget.border": "$surface",
+    "editorSuggestWidget.background": "$surface",
+    "editorSuggestWidget.selectedBackground": "$selection",
+    "editorSuggestWidget.highlightForeground": "$accent",
+    "editorGroupHeader.tabsBackground": "$bg",
+    "editorGroup.border": "$surface",
+    "tab.activeBackground": "$surface",
+    "tab.inactiveBackground": "$bg",
+    "tab.activeForeground": "$fg",
+    "tab.inactiveForeground": "$fg-muted",
+    "tab.border": "$bg",
+    "tab.activeBorderTop": "$accent",
+    "titleBar.activeBackground": "$bg",
+    "titleBar.activeForeground": "$fg-soft",
+    "titleBar.inactiveBackground": "$bg",
+    "titleBar.border": "$surface",
+    "activityBar.background": "$bg",
+    "activityBar.foreground": "$fg",
+    "activityBar.inactiveForeground": "$fg-muted",
+    "activityBar.border": "$surface",
+    "activityBar.activeBorder": "$accent",
+    "activityBarBadge.background": "$accent",
+    "activityBarBadge.foreground": "$bg",
+    "sideBar.background": "$bg",
+    "sideBar.foreground": "$fg-soft",
+    "sideBar.border": "$surface",
+    "sideBarSectionHeader.background": "$bg",
+    "sideBarSectionHeader.border": "$surface",
+    "sideBarTitle.foreground": "$fg-soft",
+    "list.activeSelectionBackground": "$selection",
+    "list.activeSelectionForeground": "$fg",
+    "list.inactiveSelectionBackground": "$surface",
+    "list.hoverBackground": "$surface",
+    "list.highlightForeground": "$accent",
+    "list.focusOutline": "$accent",
+    "list.errorForeground": "$error-text",
+    "list.warningForeground": "$warning",
+    "gitDecoration.modifiedResourceForeground": "$accent",
+    "gitDecoration.untrackedResourceForeground": "$success",
+    "gitDecoration.deletedResourceForeground": "$error-text",
+    "gitDecoration.ignoredResourceForeground": "$fg-muted",
+    "gitDecoration.conflictingResourceForeground": "$keyword",
+    "statusBar.background": "$bg",
+    "statusBar.foreground": "$fg-soft",
+    "statusBar.border": "$surface",
+    "statusBar.debuggingBackground": "$find",
+    "statusBar.noFolderBackground": "$bg",
+    "statusBarItem.remoteBackground": "$accent",
+    "statusBarItem.remoteForeground": "$bg",
+    "panel.background": "$bg",
+    "panel.border": "$surface",
+    "panelTitle.activeBorder": "$accent",
+    "panelTitle.activeForeground": "$fg",
+    "panelTitle.inactiveForeground": "$fg-muted",
+    "input.background": "$surface",
+    "input.border": "$surface",
+    "input.foreground": "$fg",
+    "input.placeholderForeground": "$fg-muted",
+    "dropdown.background": "$surface",
+    "dropdown.border": "$surface",
+    "button.background": "$button",
+    "button.foreground": "$on-button",
+    "button.hoverBackground": "$button-hover",
+    "badge.background": "$button",
+    "badge.foreground": "$on-button",
+    "scrollbarSlider.background": "$guide/55",
+    "scrollbarSlider.hoverBackground": "$guide/88",
+    "scrollbarSlider.activeBackground": "$guide-active/aa",
+    "quickInput.background": "$surface",
+    "quickInputList.focusBackground": "$selection",
+    "peekView.border": "$accent",
+    "peekViewEditor.background": "$surface",
+    "peekViewResult.background": "$bg",
+    "terminal.background": "$bg",
+    "terminal.foreground": "$fg",
+    "terminal.ansiBlack": "$ansi-black",
+    "terminal.ansiBrightBlack": "$ansi-bright-black",
+    "terminal.ansiWhite": "$ansi-white",
+    "terminal.ansiBrightWhite": "$ansi-bright-white",
+    "terminal.ansiRed": "$error",
+    "terminal.ansiBrightRed": "$ansi-bright-red",
+    "terminal.ansiGreen": "$success",
+    "terminal.ansiBrightGreen": "$ansi-bright-green",
+    "terminal.ansiYellow": "$ansi-yellow",
+    "terminal.ansiBrightYellow": "$ansi-bright-yellow",
+    "terminal.ansiBlue": "$ansi-blue",
+    "terminal.ansiBrightBlue": "$ansi-bright-blue",
+    "terminal.ansiMagenta": "$ansi-magenta",
+    "terminal.ansiBrightMagenta": "$ansi-bright-magenta",
+    "terminal.ansiCyan": "$ansi-cyan",
+    "terminal.ansiBrightCyan": "$ansi-bright-cyan",
+    "terminalCursor.foreground": "$constant"
+  },
+  "tokenColors": [
+    {
+      "scope": [
+        "comment",
+        "punctuation.definition.comment"
+      ],
+      "settings": {
+        "foreground": "$fg-muted",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "scope": [
+        "keyword",
+        "storage",
+        "storage.type",
+        "keyword.control"
+      ],
+      "settings": {
+        "foreground": "$keyword"
+      }
+    },
+    {
+      "scope": [
+        "keyword.operator",
+        "punctuation"
+      ],
+      "settings": {
+        "foreground": "$operator"
+      }
+    },
+    {
+      "scope": [
+        "string",
+        "string.quoted",
+        "markup.inline.raw"
+      ],
+      "settings": {
+        "foreground": "$string"
+      }
+    },
+    {
+      "scope": [
+        "constant.character.escape",
+        "string.regexp"
+      ],
+      "settings": {
+        "foreground": "$escape"
+      }
+    },
+    {
+      "scope": [
+        "constant.numeric",
+        "constant.language",
+        "constant.other",
+        "support.constant"
+      ],
+      "settings": {
+        "foreground": "$constant"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.function",
+        "support.function",
+        "meta.function-call"
+      ],
+      "settings": {
+        "foreground": "$function"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.type",
+        "entity.name.class",
+        "support.type",
+        "support.class",
+        "entity.other.inherited-class"
+      ],
+      "settings": {
+        "foreground": "$type"
+      }
+    },
+    {
+      "scope": [
+        "variable",
+        "meta.definition.variable"
+      ],
+      "settings": {
+        "foreground": "$fg"
+      }
+    },
+    {
+      "scope": [
+        "variable.parameter"
+      ],
+      "settings": {
+        "foreground": "$parameter"
+      }
+    },
+    {
+      "scope": [
+        "variable.other.property",
+        "variable.other.object.property",
+        "support.variable.property",
+        "meta.object-literal.key"
+      ],
+      "settings": {
+        "foreground": "$escape"
+      }
+    },
+    {
+      "scope": [
+        "variable.language",
+        "variable.language.this",
+        "variable.language.self"
+      ],
+      "settings": {
+        "foreground": "$error-text",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.tag"
+      ],
+      "settings": {
+        "foreground": "$error-text"
+      }
+    },
+    {
+      "scope": [
+        "entity.other.attribute-name"
+      ],
+      "settings": {
+        "foreground": "$constant"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.namespace",
+        "entity.name.module"
+      ],
+      "settings": {
+        "foreground": "$type"
+      }
+    },
+    {
+      "scope": [
+        "meta.attribute",
+        "meta.decorator",
+        "entity.name.function.decorator",
+        "punctuation.definition.attribute"
+      ],
+      "settings": {
+        "foreground": "$meta"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.function.macro",
+        "support.macro"
+      ],
+      "settings": {
+        "foreground": "$meta"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.lifetime",
+        "storage.modifier.lifetime"
+      ],
+      "settings": {
+        "foreground": "$lifetime",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "scope": [
+        "markup.heading",
+        "entity.name.section"
+      ],
+      "settings": {
+        "foreground": "$function",
+        "fontStyle": "bold"
+      }
+    },
+    {
+      "scope": [
+        "markup.bold"
+      ],
+      "settings": {
+        "foreground": "$fg",
+        "fontStyle": "bold"
+      }
+    },
+    {
+      "scope": [
+        "markup.italic"
+      ],
+      "settings": {
+        "foreground": "$fg",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "scope": [
+        "markup.underline.link",
+        "string.other.link"
+      ],
+      "settings": {
+        "foreground": "$accent",
+        "fontStyle": "underline"
+      }
+    },
+    {
+      "scope": [
+        "markup.inserted"
+      ],
+      "settings": {
+        "foreground": "$inserted"
+      }
+    },
+    {
+      "scope": [
+        "markup.deleted"
+      ],
+      "settings": {
+        "foreground": "$error-text"
+      }
+    },
+    {
+      "scope": [
+        "markup.changed"
+      ],
+      "settings": {
+        "foreground": "$constant"
+      }
+    },
+    {
+      "scope": [
+        "invalid"
+      ],
+      "settings": {
+        "foreground": "$error",
+        "fontStyle": "underline"
+      }
+    }
+  ],
+  "semanticTokenColors": {
+    "parameter": "$parameter",
+    "property": "$escape",
+    "namespace": "$type",
+    "type": "$type",
+    "class": "$type",
+    "struct": "$type",
+    "enum": "$type",
+    "interface": "$type",
+    "typeParameter": "$type",
+    "enumMember": "$constant",
+    "function": "$function",
+    "method": "$function",
+    "macro": "$meta",
+    "decorator": "$meta",
+    "lifetime": {
+      "foreground": "$lifetime",
+      "italic": true
+    },
+    "*.mutable": {
+      "underline": true
+    }
+  }
+}
