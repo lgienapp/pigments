@@ -1,0 +1,152 @@
+[
+  {
+    "id": "apple",
+    "name": "Apple Color List",
+    "filePath": "/downloads/pigments.clr",
+    "fileName": "pigments.clr"
+  },
+  {
+    "id": "scss",
+    "name": "SCSS Variables",
+    "filePath": "/downloads/_pigments.scss",
+    "fileName": "_pigments.scss"
+  },
+  {
+    "id": "bootstrap",
+    "name": "Bootstrap SCSS",
+    "filePath": "/downloads/pigments.bootstrap.scss",
+    "fileName": "pigments.bootstrap.scss"
+  },
+  {
+    "id": "css",
+    "name": "CSS Variables",
+    "filePath": "/downloads/pigments.css",
+    "fileName": "pigments.css"
+  },
+  {
+    "id": "gimp",
+    "name": "GIMP Palette",
+    "filePath": "/downloads/pigments.gpl",
+    "fileName": "pigments.gpl"
+  },
+  {
+    "id": "iterm-dark",
+    "name": "iTerm2 Colors (Dark)",
+    "filePath": "/downloads/pigments-dark.itermcolors",
+    "fileName": "pigments-dark.itermcolors"
+  },
+  {
+    "id": "iterm-light",
+    "name": "iTerm2 Colors (Light)",
+    "filePath": "/downloads/pigments-light.itermcolors",
+    "fileName": "pigments-light.itermcolors"
+  },
+  {
+    "id": "json",
+    "name": "JSON",
+    "filePath": "/downloads/pigments.json",
+    "fileName": "pigments.json"
+  },
+  {
+    "id": "less",
+    "name": "LESS Variables",
+    "filePath": "/downloads/pigments.less",
+    "fileName": "pigments.less"
+  },
+  {
+    "id": "libreoffice",
+    "name": "LibreOffice Palette",
+    "filePath": "/downloads/pigments.soc",
+    "fileName": "pigments.soc"
+  },
+  {
+    "id": "material",
+    "name": "Material Design",
+    "filePath": "/downloads/pigments.material.json",
+    "fileName": "pigments.material.json"
+  },
+  {
+    "id": "react",
+    "name": "React Theme",
+    "filePath": "/downloads/pigments.react.theme.js",
+    "fileName": "pigments.react.theme.js"
+  },
+  {
+    "id": "sketch",
+    "name": "Sketch Palette",
+    "filePath": "/downloads/pigments.sketchpalette",
+    "fileName": "pigments.sketchpalette"
+  },
+  {
+    "id": "svg",
+    "name": "SVG Swatches",
+    "filePath": "/downloads/pigments.svg",
+    "fileName": "pigments.svg"
+  },
+  {
+    "id": "tailwind",
+    "name": "Tailwind Config",
+    "filePath": "/downloads/pigments.tailwind.config.js",
+    "fileName": "pigments.tailwind.config.js"
+  },
+  {
+    "id": "terminal-dark",
+    "name": "Terminal.app Profile (Dark)",
+    "filePath": "/downloads/pigments-dark.terminal",
+    "fileName": "pigments-dark.terminal"
+  },
+  {
+    "id": "terminal-light",
+    "name": "Terminal.app Profile (Light)",
+    "filePath": "/downloads/pigments-light.terminal",
+    "fileName": "pigments-light.terminal"
+  },
+  {
+    "id": "tex",
+    "name": "TeX",
+    "filePath": "/downloads/pigments.sty",
+    "fileName": "pigments.sty"
+  },
+  {
+    "id": "tmux-dark",
+    "name": "tmux Theme (Dark)",
+    "filePath": "/downloads/pigments-dark.tmux.conf",
+    "fileName": "pigments-dark.tmux.conf"
+  },
+  {
+    "id": "tmux-light",
+    "name": "tmux Theme (Light)",
+    "filePath": "/downloads/pigments-light.tmux.conf",
+    "fileName": "pigments-light.tmux.conf"
+  },
+  {
+    "id": "vim",
+    "name": "Vim Colorscheme",
+    "filePath": "/downloads/pigments.vim",
+    "fileName": "pigments.vim"
+  },
+  {
+    "id": "vscode-dark",
+    "name": "VS Code Theme (Dark)",
+    "filePath": "/downloads/pigments-dark.vscode.json",
+    "fileName": "pigments-dark.vscode.json"
+  },
+  {
+    "id": "vscode-light",
+    "name": "VS Code Theme (Light)",
+    "filePath": "/downloads/pigments-light.vscode.json",
+    "fileName": "pigments-light.vscode.json"
+  },
+  {
+    "id": "winterm-dark",
+    "name": "Windows Terminal Theme (Dark)",
+    "filePath": "/downloads/pigments-dark.winterm.json",
+    "fileName": "pigments-dark.winterm.json"
+  },
+  {
+    "id": "winterm-light",
+    "name": "Windows Terminal Theme (Light)",
+    "filePath": "/downloads/pigments-light.winterm.json",
+    "fileName": "pigments-light.winterm.json"
+  }
+]

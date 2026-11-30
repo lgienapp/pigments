@@ -1,0 +1,23 @@
+{
+  "name": "Pigments Dark",
+  "background": "#2c2a27",
+  "foreground": "#f1f0ef",
+  "black": "#3d3b38",
+  "red": "#f27666",
+  "green": "#9bb989",
+  "yellow": "#d9a850",
+  "blue": "#5ea4c0",
+  "purple": "#a98ce4",
+  "cyan": "#79bacd",
+  "white": "#c8c4bf",
+  "brightBlack": "#75726f",
+  "brightRed": "#ffb0a4",
+  "brightGreen": "#d7e9b4",
+  "brightYellow": "#f6e299",
+  "brightBlue": "#98d4dd",
+  "brightPurple": "#d7b8fb",
+  "brightCyan": "#b7eceb",
+  "brightWhite": "#f1f0ef",
+  "selectionBackground": "#1e535d",
+  "cursorColor": "#e6c069"
+}

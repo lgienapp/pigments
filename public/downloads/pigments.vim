@@ -1,189 +1,152 @@
-" Pigments Color Scheme for Vim/Neovim
-" Name: pigments.vim
-" Author: Lukas Gienapp
-" License: MIT
-
-" Set up
-set background=dark
+" Pigments, generated from palette.json; picks the variant from 'background'.
 hi clear
-if exists("syntax_on")
+if exists('syntax_on')
   syntax reset
 endif
+let g:colors_name = 'pigments'
 
-let g:colors_name = "pigments"
-
-" Define colors
-let s:gray = {
-  \ "100": "#f1f0ef",
-  \ "200": "#dddad7",
-  \ "300": "#c8c4bf",
-  \ "400": "#b3afab",
-  \ "500": "#9d9a97",
-  \ "600": "#898683",
-  \ "700": "#75726f",
-  \ "800": "#615f5d",
-  \ "900": "#4f4d4a",
-  \ "1000": "#3d3b38"
-  \ }
-
-let s:blue = {
-  \ "100": "#e2f5f0",
-  \ "200": "#b7eceb",
-  \ "300": "#98d4dd",
-  \ "400": "#79bacd",
-  \ "500": "#5ea4c0",
-  \ "600": "#4590a9",
-  \ "700": "#2e7c92",
-  \ "800": "#176778",
-  \ "900": "#0b5561",
-  \ "1000": "#074248"
-  \ }
-
-let s:green = {
-  \ "100": "#f0f5c2",
-  \ "200": "#d7e9b4",
-  \ "300": "#b3cd9b",
-  \ "400": "#9bb989",
-  \ "500": "#89a377",
-  \ "600": "#788d64",
-  \ "700": "#677851",
-  \ "800": "#56633f",
-  \ "900": "#4a512d",
-  \ "1000": "#40401f"
-  \ }
-
-let s:yellow = {
-  \ "100": "#f9f2c8",
-  \ "200": "#f6e299",
-  \ "300": "#e6c069",
-  \ "400": "#d9a850",
-  \ "500": "#c98f39",
-  \ "600": "#b77927",
-  \ "700": "#9f6520",
-  \ "800": "#825420",
-  \ "900": "#5f3d16",
-  \ "1000": "#4b3313"
-  \ }
-
-let s:red = {
-  \ "100": "#ffede8",
-  \ "200": "#ffd3cc",
-  \ "300": "#ffb0a4",
-  \ "400": "#ff9283",
-  \ "500": "#f27666",
-  \ "600": "#e15953",
-  \ "700": "#cb4245",
-  \ "800": "#aa333f",
-  \ "900": "#94202b",
-  \ "1000": "#720d1e"
-  \ }
-
-let s:violet = {
-  \ "100": "#f9ecff",
-  \ "200": "#eddbff",
-  \ "300": "#d7b8fb",
-  \ "400": "#c4a1f1",
-  \ "500": "#a98ce4",
-  \ "600": "#9177d4",
-  \ "700": "#7e62c0",
-  \ "800": "#6d4da5",
-  \ "900": "#5f3f7e",
-  \ "1000": "#502f5a"
-  \ }
-
-let s:black = "#000000"
-let s:white = "#ffffff"
-
-" Function to set highlighting
-function! s:h(group, fg, bg, attr)
-  if a:fg != ""
-    exec "hi " . a:group . " guifg=" . a:fg
-  endif
-  if a:bg != ""
-    exec "hi " . a:group . " guibg=" . a:bg
-  endif
-  if a:attr != ""
-    exec "hi " . a:group . " gui=" . a:attr . " cterm=" . a:attr
-  endif
-endfunction
-
-" Vim UI
-call s:h("Normal", s:gray["100"], s:gray["1000"], "")
-call s:h("NonText", s:gray["600"], "", "")
-call s:h("Cursor", s:gray["1000"], s:blue["400"], "")
-call s:h("CursorLine", "", s:gray["900"], "none")
-call s:h("CursorLineNr", s:blue["300"], s:gray["900"], "none")
-call s:h("ColorColumn", "", s:gray["900"], "none")
-call s:h("Directory", s:blue["400"], "", "")
-call s:h("DiffAdd", s:green["300"], s:green["900"], "none")
-call s:h("DiffChange", s:yellow["300"], s:yellow["900"], "none")
-call s:h("DiffDelete", s:red["300"], s:red["900"], "none")
-call s:h("DiffText", s:blue["300"], s:blue["900"], "none")
-call s:h("ErrorMsg", s:red["400"], s:gray["1000"], "bold")
-call s:h("VertSplit", s:gray["700"], s:gray["700"], "none")
-call s:h("Folded", s:gray["500"], s:gray["900"], "")
-call s:h("FoldColumn", s:gray["500"], s:gray["900"], "")
-call s:h("SignColumn", s:gray["500"], s:gray["900"], "")
-call s:h("IncSearch", s:yellow["900"], s:yellow["300"], "none")
-call s:h("LineNr", s:gray["600"], s:gray["900"], "none")
-call s:h("MatchParen", s:blue["400"], s:gray["800"], "bold")
-call s:h("ModeMsg", s:green["400"], "", "")
-call s:h("MoreMsg", s:green["400"], "", "")
-call s:h("Pmenu", s:gray["100"], s:gray["800"], "none")
-call s:h("PmenuSel", s:gray["100"], s:blue["600"], "")
-call s:h("PmenuSbar", "", s:gray["700"], "")
-call s:h("PmenuThumb", "", s:gray["500"], "")
-call s:h("Question", s:blue["400"], "", "")
-call s:h("Search", s:yellow["900"], s:yellow["300"], "")
-call s:h("SpecialKey", s:gray["600"], "", "")
-call s:h("SpellBad", s:red["400"], "", "underline")
-call s:h("SpellCap", s:yellow["400"], "", "underline")
-call s:h("SpellLocal", s:blue["400"], "", "underline")
-call s:h("SpellRare", s:violet["400"], "", "underline")
-call s:h("StatusLine", s:gray["100"], s:gray["700"], "none")
-call s:h("StatusLineNC", s:gray["500"], s:gray["800"], "none")
-call s:h("TabLine", s:gray["500"], s:gray["800"], "none")
-call s:h("TabLineFill", s:gray["500"], s:gray["800"], "none")
-call s:h("TabLineSel", s:gray["100"], s:blue["600"], "none")
-call s:h("Title", s:blue["400"], "", "none")
-call s:h("Visual", "", s:gray["700"], "")
-call s:h("VisualNOS", "", s:gray["700"], "")
-call s:h("WarningMsg", s:yellow["500"], "", "")
-call s:h("WildMenu", s:gray["100"], s:blue["500"], "")
-
-" Standard syntax highlighting
-call s:h("Comment", s:gray["500"], "", "italic")
-call s:h("Constant", s:yellow["400"], "", "")
-call s:h("String", s:green["400"], "", "")
-call s:h("Character", s:green["400"], "", "")
-call s:h("Number", s:yellow["500"], "", "")
-call s:h("Boolean", s:yellow["500"], "", "")
-call s:h("Float", s:yellow["500"], "", "")
-call s:h("Identifier", s:red["400"], "", "none")
-call s:h("Function", s:blue["400"], "", "")
-call s:h("Statement", s:violet["500"], "", "none")
-call s:h("Conditional", s:violet["500"], "", "")
-call s:h("Repeat", s:violet["500"], "", "")
-call s:h("Label", s:violet["400"], "", "")
-call s:h("Operator", s:gray["300"], "", "")
-call s:h("Keyword", s:violet["500"], "", "")
-call s:h("Exception", s:violet["500"], "", "")
-call s:h("PreProc", s:yellow["400"], "", "")
-call s:h("Include", s:blue["400"], "", "")
-call s:h("Define", s:violet["500"], "", "none")
-call s:h("Macro", s:violet["500"], "", "")
-call s:h("PreCondit", s:yellow["400"], "", "")
-call s:h("Type", s:blue["400"], "", "none")
-call s:h("StorageClass", s:yellow["500"], "", "")
-call s:h("Structure", s:yellow["500"], "", "")
-call s:h("Typedef", s:yellow["500"], "", "")
-call s:h("Special", s:blue["300"], "", "")
-call s:h("SpecialChar", s:gray["400"], "", "")
-call s:h("Tag", s:gray["400"], "", "")
-call s:h("Delimiter", s:gray["400"], "", "")
-call s:h("SpecialComment", s:gray["400"], "", "")
-call s:h("Debug", s:gray["400"], "", "")
-call s:h("Underlined", s:blue["400"], "", "underline")
-call s:h("Ignore", s:gray["500"], "", "")
-call s:h("Error", s:red["500"], s:gray["1000"], "bold")
-call s:h("Todo", s:violet["500"], s:gray["1000"], "bold")
+if &background ==# 'dark'
+  hi Normal guifg=#f1f0ef guibg=#2c2a27 guisp=NONE gui=NONE cterm=NONE
+  hi Comment guifg=#9d9a97 guibg=NONE guisp=NONE gui=italic cterm=italic
+  hi Constant guifg=#e6c069 guibg=NONE guisp=NONE gui=NONE cterm=NONE
+  hi String guifg=#b3cd9b guibg=NONE guisp=NONE gui=NONE cterm=NONE
+  hi Character guifg=#b3cd9b guibg=NONE guisp=NONE gui=NONE cterm=NONE
+  hi Identifier guifg=#f1f0ef guibg=NONE guisp=NONE gui=NONE cterm=NONE
+  hi Function guifg=#98d4dd guibg=NONE guisp=NONE gui=NONE cterm=NONE
+  hi Statement guifg=#c4a1f1 guibg=NONE guisp=NONE gui=NONE cterm=NONE
+  hi Operator guifg=#b3afab guibg=NONE guisp=NONE gui=NONE cterm=NONE
+  hi PreProc guifg=#d7b8fb guibg=NONE guisp=NONE gui=NONE cterm=NONE
+  hi Include guifg=#c4a1f1 guibg=NONE guisp=NONE gui=NONE cterm=NONE
+  hi Type guifg=#f6e299 guibg=NONE guisp=NONE gui=NONE cterm=NONE
+  hi Special guifg=#b7eceb guibg=NONE guisp=NONE gui=NONE cterm=NONE
+  hi Tag guifg=#ff9283 guibg=NONE guisp=NONE gui=NONE cterm=NONE
+  hi Delimiter guifg=#b3afab guibg=NONE guisp=NONE gui=NONE cterm=NONE
+  hi Underlined guifg=#79bacd guibg=NONE guisp=NONE gui=underline cterm=underline
+  hi Error guifg=#f27666 guibg=NONE guisp=NONE gui=underline cterm=underline
+  hi Todo guifg=#e6c069 guibg=NONE guisp=NONE gui=bold cterm=bold
+  hi Title guifg=#98d4dd guibg=NONE guisp=NONE gui=bold cterm=bold
+  hi Directory guifg=#79bacd guibg=NONE guisp=NONE gui=NONE cterm=NONE
+  hi LineNr guifg=#75726f guibg=NONE guisp=NONE gui=NONE cterm=NONE
+  hi CursorLineNr guifg=#c8c4bf guibg=#3e3c39 guisp=NONE gui=NONE cterm=NONE
+  hi CursorLine guifg=NONE guibg=#3e3c39 guisp=NONE gui=NONE cterm=NONE
+  hi CursorColumn guifg=NONE guibg=#3e3c39 guisp=NONE gui=NONE cterm=NONE
+  hi ColorColumn guifg=NONE guibg=#3e3c39 guisp=NONE gui=NONE cterm=NONE
+  hi SignColumn guifg=#75726f guibg=#2c2a27 guisp=NONE gui=NONE cterm=NONE
+  hi FoldColumn guifg=#75726f guibg=#2c2a27 guisp=NONE gui=NONE cterm=NONE
+  hi Folded guifg=#9d9a97 guibg=#4f4d4a guisp=NONE gui=NONE cterm=NONE
+  hi NonText guifg=#615f5d guibg=NONE guisp=NONE gui=NONE cterm=NONE
+  hi SpecialKey guifg=#615f5d guibg=NONE guisp=NONE gui=NONE cterm=NONE
+  hi EndOfBuffer guifg=#615f5d guibg=NONE guisp=NONE gui=NONE cterm=NONE
+  hi Conceal guifg=#9d9a97 guibg=NONE guisp=NONE gui=NONE cterm=NONE
+  hi Visual guifg=NONE guibg=#1e535d guisp=NONE gui=NONE cterm=NONE
+  hi Search guifg=NONE guibg=#493825 guisp=NONE gui=NONE cterm=NONE
+  hi IncSearch guifg=#f1f0ef guibg=#654622 guisp=NONE gui=NONE cterm=NONE
+  hi CurSearch guifg=#f1f0ef guibg=#654622 guisp=NONE gui=NONE cterm=NONE
+  hi MatchParen guifg=#79bacd guibg=#244247 guisp=NONE gui=bold cterm=bold
+  hi StatusLine guifg=#f1f0ef guibg=#4f4d4a guisp=NONE gui=NONE cterm=NONE
+  hi StatusLineNC guifg=#9d9a97 guibg=#2c2a27 guisp=NONE gui=NONE cterm=NONE
+  hi StatusLineTerm guifg=#f1f0ef guibg=#4f4d4a guisp=NONE gui=NONE cterm=NONE
+  hi StatusLineTermNC guifg=#9d9a97 guibg=#2c2a27 guisp=NONE gui=NONE cterm=NONE
+  hi VertSplit guifg=#4f4d4a guibg=#2c2a27 guisp=NONE gui=NONE cterm=NONE
+  hi TabLine guifg=#9d9a97 guibg=#2c2a27 guisp=NONE gui=NONE cterm=NONE
+  hi TabLineSel guifg=#f1f0ef guibg=#4f4d4a guisp=NONE gui=NONE cterm=NONE
+  hi TabLineFill guifg=NONE guibg=#2c2a27 guisp=NONE gui=NONE cterm=NONE
+  hi Pmenu guifg=#f1f0ef guibg=#4f4d4a guisp=NONE gui=NONE cterm=NONE
+  hi PmenuSel guifg=#f1f0ef guibg=#176778 guisp=NONE gui=NONE cterm=NONE
+  hi PmenuMatch guifg=#79bacd guibg=#4f4d4a guisp=NONE gui=NONE cterm=NONE
+  hi PmenuMatchSel guifg=#79bacd guibg=#176778 guisp=NONE gui=NONE cterm=NONE
+  hi PmenuSbar guifg=NONE guibg=#4f4d4a guisp=NONE gui=NONE cterm=NONE
+  hi PmenuThumb guifg=NONE guibg=#75726f guisp=NONE gui=NONE cterm=NONE
+  hi WildMenu guifg=#f1f0ef guibg=#176778 guisp=NONE gui=NONE cterm=NONE
+  hi QuickFixLine guifg=NONE guibg=#253e42 guisp=NONE gui=NONE cterm=NONE
+  hi ModeMsg guifg=#f1f0ef guibg=NONE guisp=NONE gui=bold cterm=bold
+  hi MoreMsg guifg=#9bb989 guibg=NONE guisp=NONE gui=NONE cterm=NONE
+  hi Question guifg=#9bb989 guibg=NONE guisp=NONE gui=NONE cterm=NONE
+  hi ErrorMsg guifg=#ff9283 guibg=NONE guisp=NONE gui=NONE cterm=NONE
+  hi WarningMsg guifg=#d9a850 guibg=NONE guisp=NONE gui=NONE cterm=NONE
+  hi DiffAdd guifg=NONE guibg=#3d4131 guisp=NONE gui=NONE cterm=NONE
+  hi DiffDelete guifg=#75726f guibg=#562629 guisp=NONE gui=NONE cterm=NONE
+  hi DiffChange guifg=NONE guibg=#263a3d guisp=NONE gui=NONE cterm=NONE
+  hi DiffText guifg=NONE guibg=#1e535d guisp=NONE gui=NONE cterm=NONE
+  hi SpellBad guifg=NONE guibg=NONE guisp=#f27666 gui=undercurl cterm=undercurl
+  hi SpellCap guifg=NONE guibg=NONE guisp=#d9a850 gui=undercurl cterm=undercurl
+  hi SpellLocal guifg=NONE guibg=NONE guisp=#79bacd gui=undercurl cterm=undercurl
+  hi SpellRare guifg=NONE guibg=NONE guisp=#d7b8fb gui=undercurl cterm=undercurl
+  hi Cursor guifg=#2c2a27 guibg=#e6c069 guisp=NONE gui=NONE cterm=NONE
+  hi diffAdded guifg=#b3cd9b guibg=NONE guisp=NONE gui=NONE cterm=NONE
+  hi diffRemoved guifg=#ff9283 guibg=NONE guisp=NONE gui=NONE cterm=NONE
+  hi diffChanged guifg=#e6c069 guibg=NONE guisp=NONE gui=NONE cterm=NONE
+  let g:terminal_ansi_colors = ['#3d3b38', '#f27666', '#9bb989', '#d9a850', '#5ea4c0', '#a98ce4', '#79bacd', '#c8c4bf', '#75726f', '#ffb0a4', '#d7e9b4', '#f6e299', '#98d4dd', '#d7b8fb', '#b7eceb', '#f1f0ef']
+else
+  hi Normal guifg=#2c2a27 guibg=#f1f0ef guisp=NONE gui=NONE cterm=NONE
+  hi Comment guifg=#75726f guibg=NONE guisp=NONE gui=italic cterm=italic
+  hi Constant guifg=#9f6520 guibg=NONE guisp=NONE gui=NONE cterm=NONE
+  hi String guifg=#56633f guibg=NONE guisp=NONE gui=NONE cterm=NONE
+  hi Character guifg=#56633f guibg=NONE guisp=NONE gui=NONE cterm=NONE
+  hi Identifier guifg=#2c2a27 guibg=NONE guisp=NONE gui=NONE cterm=NONE
+  hi Function guifg=#2e7c92 guibg=NONE guisp=NONE gui=NONE cterm=NONE
+  hi Statement guifg=#7e62c0 guibg=NONE guisp=NONE gui=NONE cterm=NONE
+  hi Operator guifg=#75726f guibg=NONE guisp=NONE gui=NONE cterm=NONE
+  hi PreProc guifg=#9177d4 guibg=NONE guisp=NONE gui=NONE cterm=NONE
+  hi Include guifg=#7e62c0 guibg=NONE guisp=NONE gui=NONE cterm=NONE
+  hi Type guifg=#825420 guibg=NONE guisp=NONE gui=NONE cterm=NONE
+  hi Special guifg=#176778 guibg=NONE guisp=NONE gui=NONE cterm=NONE
+  hi Tag guifg=#cb4245 guibg=NONE guisp=NONE gui=NONE cterm=NONE
+  hi Delimiter guifg=#75726f guibg=NONE guisp=NONE gui=NONE cterm=NONE
+  hi Underlined guifg=#2e7c92 guibg=NONE guisp=NONE gui=underline cterm=underline
+  hi Error guifg=#cb4245 guibg=NONE guisp=NONE gui=underline cterm=underline
+  hi Todo guifg=#9f6520 guibg=NONE guisp=NONE gui=bold cterm=bold
+  hi Title guifg=#2e7c92 guibg=NONE guisp=NONE gui=bold cterm=bold
+  hi Directory guifg=#2e7c92 guibg=NONE guisp=NONE gui=NONE cterm=NONE
+  hi LineNr guifg=#9d9a97 guibg=NONE guisp=NONE gui=NONE cterm=NONE
+  hi CursorLineNr guifg=#615f5d guibg=#e7e5e3 guisp=NONE gui=NONE cterm=NONE
+  hi CursorLine guifg=NONE guibg=#e7e5e3 guisp=NONE gui=NONE cterm=NONE
+  hi CursorColumn guifg=NONE guibg=#e7e5e3 guisp=NONE gui=NONE cterm=NONE
+  hi ColorColumn guifg=NONE guibg=#e7e5e3 guisp=NONE gui=NONE cterm=NONE
+  hi SignColumn guifg=#9d9a97 guibg=#f1f0ef guisp=NONE gui=NONE cterm=NONE
+  hi FoldColumn guifg=#9d9a97 guibg=#f1f0ef guisp=NONE gui=NONE cterm=NONE
+  hi Folded guifg=#75726f guibg=#dddad7 guisp=NONE gui=NONE cterm=NONE
+  hi NonText guifg=#c8c4bf guibg=NONE guisp=NONE gui=NONE cterm=NONE
+  hi SpecialKey guifg=#c8c4bf guibg=NONE guisp=NONE gui=NONE cterm=NONE
+  hi EndOfBuffer guifg=#c8c4bf guibg=NONE guisp=NONE gui=NONE cterm=NONE
+  hi Conceal guifg=#75726f guibg=NONE guisp=NONE gui=NONE cterm=NONE
+  hi Visual guifg=NONE guibg=#caedec guisp=NONE gui=NONE cterm=NONE
+  hi Search guifg=NONE guibg=#ede0c2 guisp=NONE gui=NONE cterm=NONE
+  hi IncSearch guifg=#2c2a27 guibg=#ead096 guisp=NONE gui=NONE cterm=NONE
+  hi CurSearch guifg=#2c2a27 guibg=#ead096 guisp=NONE gui=NONE cterm=NONE
+  hi MatchParen guifg=#2e7c92 guibg=#daeeed guisp=NONE gui=bold cterm=bold
+  hi StatusLine guifg=#2c2a27 guibg=#dddad7 guisp=NONE gui=NONE cterm=NONE
+  hi StatusLineNC guifg=#75726f guibg=#f1f0ef guisp=NONE gui=NONE cterm=NONE
+  hi StatusLineTerm guifg=#2c2a27 guibg=#dddad7 guisp=NONE gui=NONE cterm=NONE
+  hi StatusLineTermNC guifg=#75726f guibg=#f1f0ef guisp=NONE gui=NONE cterm=NONE
+  hi VertSplit guifg=#dddad7 guibg=#f1f0ef guisp=NONE gui=NONE cterm=NONE
+  hi TabLine guifg=#75726f guibg=#f1f0ef guisp=NONE gui=NONE cterm=NONE
+  hi TabLineSel guifg=#2c2a27 guibg=#dddad7 guisp=NONE gui=NONE cterm=NONE
+  hi TabLineFill guifg=NONE guibg=#f1f0ef guisp=NONE gui=NONE cterm=NONE
+  hi Pmenu guifg=#2c2a27 guibg=#dddad7 guisp=NONE gui=NONE cterm=NONE
+  hi PmenuSel guifg=#2c2a27 guibg=#b7eceb guisp=NONE gui=NONE cterm=NONE
+  hi PmenuMatch guifg=#2e7c92 guibg=#dddad7 guisp=NONE gui=NONE cterm=NONE
+  hi PmenuMatchSel guifg=#2e7c92 guibg=#b7eceb guisp=NONE gui=NONE cterm=NONE
+  hi PmenuSbar guifg=NONE guibg=#dddad7 guisp=NONE gui=NONE cterm=NONE
+  hi PmenuThumb guifg=NONE guibg=#b3afab guisp=NONE gui=NONE cterm=NONE
+  hi WildMenu guifg=#2c2a27 guibg=#b7eceb guisp=NONE gui=NONE cterm=NONE
+  hi QuickFixLine guifg=NONE guibg=#deefee guisp=NONE gui=NONE cterm=NONE
+  hi ModeMsg guifg=#2c2a27 guibg=NONE guisp=NONE gui=bold cterm=bold
+  hi MoreMsg guifg=#677851 guibg=NONE guisp=NONE gui=NONE cterm=NONE
+  hi Question guifg=#677851 guibg=NONE guisp=NONE gui=NONE cterm=NONE
+  hi ErrorMsg guifg=#cb4245 guibg=NONE guisp=NONE gui=NONE cterm=NONE
+  hi WarningMsg guifg=#b77927 guibg=NONE guisp=NONE gui=NONE cterm=NONE
+  hi DiffAdd guifg=NONE guibg=#e7edd7 guisp=NONE gui=NONE cterm=NONE
+  hi DiffDelete guifg=#9d9a97 guibg=#f7e4e1 guisp=NONE gui=NONE cterm=NONE
+  hi DiffChange guifg=NONE guibg=#e2efee guisp=NONE gui=NONE cterm=NONE
+  hi DiffText guifg=NONE guibg=#caedec guisp=NONE gui=NONE cterm=NONE
+  hi SpellBad guifg=NONE guibg=NONE guisp=#cb4245 gui=undercurl cterm=undercurl
+  hi SpellCap guifg=NONE guibg=NONE guisp=#b77927 gui=undercurl cterm=undercurl
+  hi SpellLocal guifg=NONE guibg=NONE guisp=#2e7c92 gui=undercurl cterm=undercurl
+  hi SpellRare guifg=NONE guibg=NONE guisp=#9177d4 gui=undercurl cterm=undercurl
+  hi Cursor guifg=#f1f0ef guibg=#9f6520 guisp=NONE gui=NONE cterm=NONE
+  hi diffAdded guifg=#677851 guibg=NONE guisp=NONE gui=NONE cterm=NONE
+  hi diffRemoved guifg=#cb4245 guibg=NONE guisp=NONE gui=NONE cterm=NONE
+  hi diffChanged guifg=#9f6520 guibg=NONE guisp=NONE gui=NONE cterm=NONE
+  let g:terminal_ansi_colors = ['#4f4d4a', '#cb4245', '#677851', '#9f6520', '#2e7c92', '#7e62c0', '#4590a9', '#b3afab', '#898683', '#f27666', '#89a377', '#c98f39', '#5ea4c0', '#a98ce4', '#79bacd', '#dddad7']
+endif

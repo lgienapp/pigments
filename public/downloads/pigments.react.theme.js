@@ -4,6 +4,7 @@ import { createGlobalStyle } from 'styled-components';
 export const theme = {
   pigments: {
     gray: {
+      50: '#fcfbfa',
       100: '#f1f0ef',
       200: '#dddad7',
       300: '#c8c4bf',
@@ -14,18 +15,7 @@ export const theme = {
       800: '#615f5d',
       900: '#4f4d4a',
       1000: '#3d3b38',
-    },
-    blue: {
-      100: '#e2f5f0',
-      200: '#b7eceb',
-      300: '#98d4dd',
-      400: '#79bacd',
-      500: '#5ea4c0',
-      600: '#4590a9',
-      700: '#2e7c92',
-      800: '#176778',
-      900: '#0b5561',
-      1000: '#074248',
+      1100: '#2c2a27',
     },
     green: {
       100: '#f0f5c2',
@@ -39,17 +29,29 @@ export const theme = {
       900: '#4a512d',
       1000: '#40401f',
     },
-    yellow: {
-      100: '#f9f2c8',
-      200: '#f6e299',
-      300: '#e6c069',
-      400: '#d9a850',
-      500: '#c98f39',
-      600: '#b77927',
-      700: '#9f6520',
-      800: '#825420',
-      900: '#5f3d16',
-      1000: '#4b3313',
+    blue: {
+      100: '#e2f5f0',
+      200: '#b7eceb',
+      300: '#98d4dd',
+      400: '#79bacd',
+      500: '#5ea4c0',
+      600: '#4590a9',
+      700: '#2e7c92',
+      800: '#176778',
+      900: '#0b5561',
+      1000: '#074248',
+    },
+    violet: {
+      100: '#f9ecff',
+      200: '#eddbff',
+      300: '#d7b8fb',
+      400: '#c4a1f1',
+      500: '#a98ce4',
+      600: '#9177d4',
+      700: '#7e62c0',
+      800: '#6d4da5',
+      900: '#5f3f7e',
+      1000: '#502f5a',
     },
     red: {
       100: '#ffede8',
@@ -63,17 +65,17 @@ export const theme = {
       900: '#94202b',
       1000: '#720d1e',
     },
-    violet: {
-      100: '#f9ecff',
-      200: '#eddbff',
-      300: '#d7b8fb',
-      400: '#c4a1f1',
-      500: '#a98ce4',
-      600: '#9177d4',
-      700: '#7e62c0',
-      800: '#6d4da5',
-      900: '#5f3f7e',
-      1000: '#502f5a',
+    yellow: {
+      100: '#f9f2c8',
+      200: '#f6e299',
+      300: '#e6c069',
+      400: '#d9a850',
+      500: '#c98f39',
+      600: '#b77927',
+      700: '#9f6520',
+      800: '#825420',
+      900: '#5f3d16',
+      1000: '#4b3313',
     },
     black: '#000000',
     white: '#ffffff',
@@ -154,7 +156,8 @@ export const theme = {
 // Example of how to create CSS custom properties from the theme
 export const GlobalStyle = createGlobalStyle`
   :root {
-    /* Gray */
+    /* Ash Gray */
+    --pigments-gray-50: ${props => props.theme.pigments.gray[50]};
     --pigments-gray-100: ${props => props.theme.pigments.gray[100]};
     --pigments-gray-200: ${props => props.theme.pigments.gray[200]};
     --pigments-gray-300: ${props => props.theme.pigments.gray[300]};
@@ -165,20 +168,9 @@ export const GlobalStyle = createGlobalStyle`
     --pigments-gray-800: ${props => props.theme.pigments.gray[800]};
     --pigments-gray-900: ${props => props.theme.pigments.gray[900]};
     --pigments-gray-1000: ${props => props.theme.pigments.gray[1000]};
+    --pigments-gray-1100: ${props => props.theme.pigments.gray[1100]};
 
-    /* Blue */
-    --pigments-blue-100: ${props => props.theme.pigments.blue[100]};
-    --pigments-blue-200: ${props => props.theme.pigments.blue[200]};
-    --pigments-blue-300: ${props => props.theme.pigments.blue[300]};
-    --pigments-blue-400: ${props => props.theme.pigments.blue[400]};
-    --pigments-blue-500: ${props => props.theme.pigments.blue[500]};
-    --pigments-blue-600: ${props => props.theme.pigments.blue[600]};
-    --pigments-blue-700: ${props => props.theme.pigments.blue[700]};
-    --pigments-blue-800: ${props => props.theme.pigments.blue[800]};
-    --pigments-blue-900: ${props => props.theme.pigments.blue[900]};
-    --pigments-blue-1000: ${props => props.theme.pigments.blue[1000]};
-
-    /* Green */
+    /* Celadonite Green */
     --pigments-green-100: ${props => props.theme.pigments.green[100]};
     --pigments-green-200: ${props => props.theme.pigments.green[200]};
     --pigments-green-300: ${props => props.theme.pigments.green[300]};
@@ -190,19 +182,31 @@ export const GlobalStyle = createGlobalStyle`
     --pigments-green-900: ${props => props.theme.pigments.green[900]};
     --pigments-green-1000: ${props => props.theme.pigments.green[1000]};
 
-    /* Yellow */
-    --pigments-yellow-100: ${props => props.theme.pigments.yellow[100]};
-    --pigments-yellow-200: ${props => props.theme.pigments.yellow[200]};
-    --pigments-yellow-300: ${props => props.theme.pigments.yellow[300]};
-    --pigments-yellow-400: ${props => props.theme.pigments.yellow[400]};
-    --pigments-yellow-500: ${props => props.theme.pigments.yellow[500]};
-    --pigments-yellow-600: ${props => props.theme.pigments.yellow[600]};
-    --pigments-yellow-700: ${props => props.theme.pigments.yellow[700]};
-    --pigments-yellow-800: ${props => props.theme.pigments.yellow[800]};
-    --pigments-yellow-900: ${props => props.theme.pigments.yellow[900]};
-    --pigments-yellow-1000: ${props => props.theme.pigments.yellow[1000]};
+    /* Prussian Blue */
+    --pigments-blue-100: ${props => props.theme.pigments.blue[100]};
+    --pigments-blue-200: ${props => props.theme.pigments.blue[200]};
+    --pigments-blue-300: ${props => props.theme.pigments.blue[300]};
+    --pigments-blue-400: ${props => props.theme.pigments.blue[400]};
+    --pigments-blue-500: ${props => props.theme.pigments.blue[500]};
+    --pigments-blue-600: ${props => props.theme.pigments.blue[600]};
+    --pigments-blue-700: ${props => props.theme.pigments.blue[700]};
+    --pigments-blue-800: ${props => props.theme.pigments.blue[800]};
+    --pigments-blue-900: ${props => props.theme.pigments.blue[900]};
+    --pigments-blue-1000: ${props => props.theme.pigments.blue[1000]};
 
-    /* Red */
+    /* Manganese Violet */
+    --pigments-violet-100: ${props => props.theme.pigments.violet[100]};
+    --pigments-violet-200: ${props => props.theme.pigments.violet[200]};
+    --pigments-violet-300: ${props => props.theme.pigments.violet[300]};
+    --pigments-violet-400: ${props => props.theme.pigments.violet[400]};
+    --pigments-violet-500: ${props => props.theme.pigments.violet[500]};
+    --pigments-violet-600: ${props => props.theme.pigments.violet[600]};
+    --pigments-violet-700: ${props => props.theme.pigments.violet[700]};
+    --pigments-violet-800: ${props => props.theme.pigments.violet[800]};
+    --pigments-violet-900: ${props => props.theme.pigments.violet[900]};
+    --pigments-violet-1000: ${props => props.theme.pigments.violet[1000]};
+
+    /* Iron Oxide Red */
     --pigments-red-100: ${props => props.theme.pigments.red[100]};
     --pigments-red-200: ${props => props.theme.pigments.red[200]};
     --pigments-red-300: ${props => props.theme.pigments.red[300]};
@@ -214,17 +218,17 @@ export const GlobalStyle = createGlobalStyle`
     --pigments-red-900: ${props => props.theme.pigments.red[900]};
     --pigments-red-1000: ${props => props.theme.pigments.red[1000]};
 
-    /* Violet */
-    --pigments-violet-100: ${props => props.theme.pigments.violet[100]};
-    --pigments-violet-200: ${props => props.theme.pigments.violet[200]};
-    --pigments-violet-300: ${props => props.theme.pigments.violet[300]};
-    --pigments-violet-400: ${props => props.theme.pigments.violet[400]};
-    --pigments-violet-500: ${props => props.theme.pigments.violet[500]};
-    --pigments-violet-600: ${props => props.theme.pigments.violet[600]};
-    --pigments-violet-700: ${props => props.theme.pigments.violet[700]};
-    --pigments-violet-800: ${props => props.theme.pigments.violet[800]};
-    --pigments-violet-900: ${props => props.theme.pigments.violet[900]};
-    --pigments-violet-1000: ${props => props.theme.pigments.violet[1000]};
+    /* Gold Ochre Yellow */
+    --pigments-yellow-100: ${props => props.theme.pigments.yellow[100]};
+    --pigments-yellow-200: ${props => props.theme.pigments.yellow[200]};
+    --pigments-yellow-300: ${props => props.theme.pigments.yellow[300]};
+    --pigments-yellow-400: ${props => props.theme.pigments.yellow[400]};
+    --pigments-yellow-500: ${props => props.theme.pigments.yellow[500]};
+    --pigments-yellow-600: ${props => props.theme.pigments.yellow[600]};
+    --pigments-yellow-700: ${props => props.theme.pigments.yellow[700]};
+    --pigments-yellow-800: ${props => props.theme.pigments.yellow[800]};
+    --pigments-yellow-900: ${props => props.theme.pigments.yellow[900]};
+    --pigments-yellow-1000: ${props => props.theme.pigments.yellow[1000]};
 
     /* Base Colors */
     --pigments-black: ${props => props.theme.pigments.black};
